@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Application.Tests/Application.Tests.csproj" />
+  <Project Path="Application/Application.csproj" />
+  <Project Path="Data/Data.csproj" />
+  <Project Path="Domain.Tests/Domain.csproj" />
+  <Project Path="FlightTest/FlightTest.csproj" />
+</Solution>
